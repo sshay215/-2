@@ -1,0 +1,5 @@
+{
+  "name": "视界智行 - 本地AI学术伴侣",
+  "description": "专为大学生设计的隐私优先、端侧多模态AI助手。具备校园事务自动化、专业软件辅导（CAD/MATLAB）及本地资源监控功能。",
+  "requestFramePermissions": []
+}
